@@ -1,0 +1,9 @@
+pymongo
+qdrant-client==1.9.1
+redis
+requests
+sentence-transformers
+transformers
+torch
+pillow
+python-dotenv
